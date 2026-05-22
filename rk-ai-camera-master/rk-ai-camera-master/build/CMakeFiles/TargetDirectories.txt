@@ -1,0 +1,3 @@
+/home/lzp/rk_project/rk3566-ai-camera-v1/build/CMakeFiles/rebuild_cache.dir
+/home/lzp/rk_project/rk3566-ai-camera-v1/build/CMakeFiles/edit_cache.dir
+/home/lzp/rk_project/rk3566-ai-camera-v1/build/CMakeFiles/rk_cmake_project.dir
